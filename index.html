@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+<title>T-Shirt Website</title>
+
+</head>
+<body>
+
+<nav>
+  <div class="logo">TShirtify</div>
+  <div class="menu-btn" onclick="document.querySelector('nav ul').classList.toggle('show')">
+    ☰
+  </div>
+  <ul>
+    <li><a href="#home">Home</a></li>
+    <li><a href="./gallery.html">Shop</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#footer">Contact</a></li>
+  </ul>
+</nav>
+
+<section class="hero" id="home">
+  <div class="hero-content">
+    <h1 class="hero-title">Wear Your <span>Style</span></h1>
+    <p class="hero-subtitle">Trendy, Comfortable & Made Just For You</p>
+    <a href="#shop" class="btn">Shop Now</a>
+  </div>
+</section>
+
+<section class="why-choose-us">
+  <h2>Why Choose Us?</h2>
+  <div class="choose-container">
+    <div class="choose-item">
+      <img src="./assets/fabric-removebg-preview.png " alt="Premium Fabric">
+      <h3>Premium Quality Fabric</h3>
+      <p>Soft, breathable, and long-lasting T-shirts for ultimate comfort.</p>
+    </div>
+
+    <div class="choose-item">
+      <img src="./assets/design-removebg-preview.png" alt="Custom Printing">
+      <h3>Custom Printing</h3>
+      <p>We print your unique design exactly how you imagine it.</p>
+    </div>
+
+    <div class="choose-item">
+      <img src="./assets/OIP__2_-removebg-preview.png" alt="Affordable Pricing">
+      <h3>Affordable Pricing</h3>
+      <p>Get top-notch quality without burning a hole in your pocket.</p>
+    </div>
+
+    <div class="choose-item">
+      <img src="./assets/OIP__3_-removebg-preview.png" alt="Fast Delivery">
+      <h3>Fast Delivery</h3>
+      <p>Quick turnaround to get your T-shirt right when you need it.</p>
+    </div>
+  </div>
+</section>
+
+<!-- featured products -->
+
+
+<section class="featured">
+  <div class="featured-header">
+    <h2>Featured T-Shirts</h2>
+    <p>Handpicked designs for you — stylish, comfortable, and perfect for any occasion.</p>
+  </div>
+
+  <div class="stack-container">
+    <div class="stack-item">
+      <div class="img-container">
+        <img src="./assets/white-t-removebg-preview.png" alt="White T-shirt">
+      </div>
+      <div class="details">
+        <h3>Classic White Tee</h3>
+        <p class="price">₹499</p>
+        <button>Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="stack-item">
+      <div class="img-container">
+        <img src="./assets/black-t-removebg-preview.png" alt="Black T-shirt">
+      </div>
+      <div class="details">
+        <h3>Premium Black Tee</h3>
+        <p class="price">₹599</p>
+        <button>Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="stack-item">
+      <div class="img-container">
+        <img src="./assets/red-t-removebg-preview.png" alt="Red T-shirt">
+      </div>
+      <div class="details">
+        <h3>Trendy Red Tee</h3>
+        <p class="price">₹699</p>
+        <button>Add to Cart</button>
+      </div>
+    </div>
+  </div>
+
+  <a href="gallery.html" class="see-more-btn">See More</a>
+</section>
+
+
+
+
+<!-- about -->
+
+<section id="about" class="about-us">
+  <div class="about-container">
+    <div class="about-text">
+      <h2>About Us</h2>
+      <p>
+        Welcome to <strong style="color: #ff4d6d;">TShirtify</strong> — where your imagination meets fabric!  
+        We’re a young and passionate startup bringing your ideas to life on premium-quality T-shirts.
+      </p>
+      <p>
+        Whether you want your favorite quote, a unique graphic, or a design you’ve been dreaming of —  
+        we print exactly what you love, just the way you want it.
+      </p>
+      <p>
+        Our mission is simple: <em>“You imagine it, we print it.”</em>  
+        From casual wear to special occasions, we make sure every T-shirt tells your story.
+      </p>
+      <a href="gallery.html" class="shop-now-btn">Start Designing</a>
+    </div>
+
+    <div class="about-image">
+      <img src="./assets/OIP (1).webp" class="active" alt="Custom T-shirt Printing">
+      <img src="./assets/OIP.webp" alt="">
+      <img src="./assets/toa-heftiba-U5YCHEciBOI-unsplash.jpg" alt="">
+      <img src="./assets/kobu-agency-zks28D9r0QQ-unsplash.jpg" alt="">
+      <img src="./assets/download.webp" alt="">
+      <!-- <button class="slider-btn prev" onclick="changeSlide(-1)">❮</button>
+      <button class="slider-btn next" onclick="changeSlide(1)">❯</button> -->
+    </div>
+  </div>
+</section>
+
+<section class="reviews">
+  <h2 class="section-title">Customer Reviews</h2>
+  <div class="reviews-container">
+    
+    <!-- Review Card 1 -->
+    <div class="review-card">
+      <img src="./assets/women1.jpg" alt="Priya Sharma" class="review-img">
+      <div class="rating">⭐⭐⭐⭐⭐</div>
+      <h4 class="customer-name">Priya Sharma</h4>
+      <p class="review-text">
+        "Absolutely love the quality of the T-shirts! The print is vibrant and the fabric feels amazing."
+      </p>
+    </div>
+
+    <!-- Review Card 2 -->
+    <div class="review-card">
+      <img src="./assets/men1.jpg" alt="Rohan Verma" class="review-img">
+      <div class="rating">⭐⭐⭐⭐⭐</div>
+      <h4 class="customer-name">Rohan Verma</h4>
+      <p class="review-text">
+        "I ordered a custom design for my brother's birthday, and it came out perfect. Highly recommend!"
+      </p>
+    </div>
+
+    <!-- Review Card 3 -->
+    <div class="review-card">
+      <img src="./assets/women2.webp" alt="Ananya Singh" class="review-img">
+      <div class="rating">⭐⭐⭐⭐</div>
+      <h4 class="customer-name">Ananya Singh</h4>
+      <p class="review-text">
+        "Fast delivery, great quality, and affordable prices. Will definitely shop again!"
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<section class="our-process">
+  <h2>Our Process</h2>
+  <div class="process-steps">
+    <div class="step">
+      <div class="icon">🎨</div>
+      <h3>1. Choose Design</h3>
+      <p>Select your favorite design or upload your own.</p>
+    </div>
+    <div class="step">
+      <div class="icon">🖨️</div>
+      <h3>2. We Print</h3>
+      <p>We print your design with premium quality and care.</p>
+    </div>
+    <div class="step">
+      <div class="icon">📦</div>
+      <h3>3. Fast Delivery</h3>
+      <p>Your T-shirt is shipped quickly to your doorstep.</p>
+    </div>
+    <div class="step">
+      <div class="icon">😍</div>
+      <h3>4. Wear with Pride</h3>
+      <p>Show off your custom tee with confidence!</p>
+    </div>
+  </div>
+</section>
+
+<section class="special-offers">
+  <div class="offer-container">
+    <h2>🔥 Special Offer</h2>
+    <p class="offer-text">Flat <span>20% OFF</span> on Your First Order!</p>
+    <p class="offer-subtext">Limited time only — Don’t miss out!</p>
+    <a href="gallery.html" class="offer-btn">Shop Now</a>
+  </div>
+</section>
+
+
+<footer class="footer" id="footer">
+  <div class="footer-container">
+    
+    <!-- About Section -->
+    <div class="footer-about">
+      <h3>TShirtify</h3>
+      <p>Where your imagination meets fabric! We print custom designs on premium T-shirts to match your style.</p>
+    </div>
+
+    <!-- Quick Links -->
+    <div class="footer-links">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="./gallery.html">Shop</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#footer">Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- Contact Info -->
+    <div class="footer-contact">
+      <h4>Contact Us</h4>
+      <p>Email: support@TShirtify.com</p>
+      <p>Phone: +91 1111222255</p>
+      <p>Address: Mumbai, India</p>
+    </div>
+
+    <!-- Social Media -->
+    <div class="footer-social">
+      <h4>Follow Us</h4>
+      <a href="#"><i class="fa-brands fa-instagram"></i></a>
+      <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+      <a href="#"><i class="fa-brands fa-twitter"></i></a>
+      <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2025 TrendTee. All Rights Reserved.</p>
+  </div>
+</footer>
+
+
+
+<script>
+  let currentIndex = 0;
+  const images = document.querySelectorAll('.about-image img');
+  const total = images.length;
+
+  function showSlide(index) {
+    images.forEach(img => img.classList.remove('active'));
+    images[index].classList.add('active');
+  }
+
+  function changeSlide(step) {
+    currentIndex = (currentIndex + step + total) % total;
+    showSlide(currentIndex);
+  }
+
+  // Auto-slide every 3s
+  setInterval(() => {
+    changeSlide(1);
+  }, 3000);
+</script>
+
+</body>
+</html>

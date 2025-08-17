@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+</head>
+<body>
+
+  <nav>
+  <div class="logo">TShirtify</div>
+  <div class="menu-btn" onclick="document.querySelector('nav ul').classList.toggle('show')">
+    ☰
+  </div>
+  <ul>
+    <li><a href="./index.html">Home</a></li>
+    <li><a href="./gallery.html">Shop</a></li>
+    <li><a href="./index.html">About</a></li>
+    <li><a href="#footer">Contact</a></li>
+  </ul>
+</nav>
+
+
+  <section class="gallery" id="gallery">
+  <h2>Our Collection</h2>
+
+  <!-- Full Width Hero with Overlay -->
+<div class="gallery-hero">
+  <img src="t-shirt.jpg" alt="Featured T-shirt">
+  <div class="hero-overlay">
+    <h1>Wear Your Personality</h1>
+    <p>Bold prints. Timeless style. Premium comfort.</p>
+    <p class="tagline">From streetwear vibes to classic fits — we’ve got your perfect tee.</p>
+  </div>
+</div>
+
+
+  <!-- 15 T-Shirt Products -->
+  <div class="gallery-grid" id="products">
+    <!-- Repeat these blocks for each t-shirt -->
+    <div class="gallery-item">
+      <img src="red-t-removebg-preview.png" alt="Classic Black Tee">
+      <h3>Classic Black Tee</h3>
+      <p class="price">₹499</p>
+      <a href="#" class="shop-btn">Shop Now</a>
+    </div>
+    <div class="gallery-item">
+      <img src="red-t-removebg-preview.png" alt="White Cotton Tee">
+      <h3>White Cotton Tee</h3>
+      <p class="price">₹549</p>
+      <a href="#" class="shop-btn">Shop Now</a>
+    </div>
+    <div class="gallery-item">
+      <img src="red-t-removebg-preview.png" alt="Brown Oversized Tee">
+      <h3>Brown Oversized Tee</h3>
+      <p class="price">₹599</p>
+      <a href="#" class="shop-btn">Shop Now</a>
+    </div>
+    <!-- Add remaining 12 t-shirts -->
+    <div class="gallery-item">
+      <img src="red-t-removebg-preview.png" alt="Graphic Streetwear Tee">
+      <h3>Graphic Streetwear Tee</h3>
+      <p class="price">₹699</p>
+      <a href="#" class="shop-btn">Shop Now</a>
+    </div>
+    <div class="gallery-item">
+      <img src="red-t-removebg-preview.png" alt="Vintage Wash Tee">
+      <h3>Vintage Wash Tee</h3>
+      <p class="price">₹799</p>
+      <a href="#" class="shop-btn">Shop Now</a>
+    </div>
+    <div class="gallery-item">
+      <img src="red-t-removebg-preview.png" alt="Tie-Dye Tee">
+      <h3>Tie-Dye Tee</h3>
+      <p class="price">₹849</p>
+      <a href="#" class="shop-btn">Shop Now</a>
+    </div>
+    <div class="gallery-item">
+      <img src="red-t-removebg-preview.png" alt="Minimalist White Tee">
+      <h3>Minimalist White Tee</h3>
+      <p class="price">₹549</p>
+      <a href="#" class="shop-btn">Shop Now</a>
+    </div>
+    <div class="gallery-item">
+      <img src="red-t-removebg-preview.png" alt="Abstract Art Tee">
+      <h3>Abstract Art Tee</h3>
+      <p class="price">₹899</p>
+      <a href="#" class="shop-btn">Shop Now</a>
+    </div>
+    <div class="gallery-item">
+      <img src="red-t-removebg-preview.png" alt="Nature Print Tee">
+      <h3>Nature Print Tee</h3>
+      <p class="price">₹699</p>
+      <a href="#" class="shop-btn">Shop Now</a>
+    </div>
+    <div class="gallery-item">
+      <img src="red-t-removebg-preview.png" alt="Retro Pop Tee">
+      <h3>Retro Pop Tee</h3>
+      <p class="price">₹749</p>
+      <a href="#" class="shop-btn">Shop Now</a>
+    </div>
+    <div class="gallery-item">
+      <img src="red-t-removebg-preview.png" alt="Denim Pocket Tee">
+      <h3>Denim Pocket Tee</h3>
+      <p class="price">₹899</p>
+      <a href="#" class="shop-btn">Shop Now</a>
+    </div>
+    <div class="gallery-item">
+      <img src="red-t-removebg-preview.png" alt="Sports Active Tee">
+      <h3>Sports Active Tee</h3>
+      <p class="price">₹999</p>
+      <a href="#" class="shop-btn">Shop Now</a>
+    </div>
+    <div class="gallery-item">
+      <img src="red-t-removebg-preview.png" alt="Cool Blue Tee">
+      <h3>Cool Blue Tee</h3>
+      <p class="price">₹549</p>
+      <a href="#" class="shop-btn">Shop Now</a>
+    </div>
+    <div class="gallery-item">
+      <img src="red-t-removebg-preview.png" alt="Festival Vibe Tee">
+      <h3>Festival Vibe Tee</h3>
+      <p class="price">₹799</p>
+      <a href="#" class="shop-btn">Shop Now</a>
+    </div>
+    <div class="gallery-item">
+      <img src="red-t-removebg-preview.png" alt="Street King Tee">
+      <h3>Street King Tee</h3>
+      <p class="price">₹899</p>
+      <a href="#" class="shop-btn">Shop Now</a>
+    </div>
+  </div>
+</section>
+
+<footer class="footer" id="footer">
+  <div class="footer-container">
+    
+    <!-- About Section -->
+    <div class="footer-about">
+      <h3>TShirtify</h3>
+      <p>Where your imagination meets fabric! We print custom designs on premium T-shirts to match your style.</p>
+    </div>
+
+    <!-- Quick Links -->
+    <div class="footer-links">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="./index.html">Home</a></li>
+        <li><a href="./gallery.html">Shop</a></li>
+        <li><a href="./index.html">About Us</a></li>  
+        <li><a href="./index.html">Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- Contact Info -->
+    <div class="footer-contact">
+      <h4>Contact Us</h4>
+      <p>Email: support@TShirtify.com</p>
+      <p>Phone: +91 1111222255</p>
+      <p>Address: Mumbai, India</p>
+    </div>
+
+    <!-- Social Media -->
+    <div class="footer-social">
+      <h4>Follow Us</h4>
+      <a href="#"><i class="fa-brands fa-instagram"></i></a>
+      <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+      <a href="#"><i class="fa-brands fa-twitter"></i></a>
+      <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2025 TrendTee. All Rights Reserved.</p>
+  </div>
+</footer>
+
+
+
+</body>
+</html>
